@@ -55,3 +55,9 @@ notices.
   If it conflicts with a guide, **settings.json wins**.
 - **Reuse before creating**, keep changes consistent with existing patterns, and
   write code/comments in **English**.
+- **No unnecessary comments.** Code must be self-explanatory through clear naming
+  and structure. Add a comment **only** when strictly necessary — to explain a
+  non-obvious *why*, a gotcha, or a constraint the code cannot express itself
+  (e.g. "do not remove this call — it refreshes the session"). Do not narrate
+  *what* the code already says, and never add docblocks that just restate the
+  function name.
